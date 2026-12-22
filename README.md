@@ -1,49 +1,82 @@
-# Hi, I'm Purshath Ali 👋
+# 👋 Hi, I'm Purshath Ali
 
-### Computer Science Engineering Student | AI & ML | Aspiring Software Developer
+### 🎓 Computer Science Engineering | AI & Machine Learning
 
-I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **Presidency University, Bengaluru**.
+**Aspiring Software Developer | QA & Testing Enthusiast | Data Analytics Learner**
 
-I'm interested in building practical software solutions, analyzing data, and exploring intelligent applications. I enjoy learning new technologies and improving my technical and problem-solving skills.
+---
 
-### 🎯 Areas of Interest
-- Software Development
-- Software Testing & Quality Assurance (QA)
-- Data Analytics and Business Intelligence
-- Artificial Intelligence & Machine Learning
+## 🚀 About Me
 
-### 💻 Technical Skills
+I'm a Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning** at **Presidency University, Bengaluru**.
 
-- **Programming:** Python, Java
+I enjoy building practical software applications, exploring new technologies, solving problems, and continuously improving my technical skills.
+
+- 💻 Interested in Software Development and Quality Assurance.
+- 🧪 Exploring Software Testing and Automation.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🤖 Exploring AI and Machine Learning applications.
+- 🌱 Always learning and improving.
+
+---
+
+## 💻 Technical Skills
+
+- **Programming Languages:** Python, Java
 - **Database:** SQL, MySQL
 - **Data Visualization:** Power BI
 - **Web Technologies:** HTML, CSS
 - **Tools:** Git, GitHub, VS Code
 
-### 🚀 Projects
+---
 
-**1. AI Powered Smart Toy and Educational Game Platform**
-- An educational platform combining AI-powered interaction and learning games.
-- Technologies: React, TypeScript, Vite, Node.js, Express, MySQL, Gemini API.
+## 📌 Featured Projects
 
-**2. Liver Disease Prediction**
-- Machine learning project developed as part of an AI/ML internship at MS Intern Solutions.
-- Focus: Machine learning and disease prediction.
+### 1. AI Powered Smart Toy and Educational Game Platform
 
-**3. Online Feedback Management System**
-- Java-based project focused on collecting and managing feedback.
+An educational platform combining AI-powered interaction, learning activities, educational games, and learner progress tracking.
 
-### 🌱 Currently Learning
-- Software Testing and QA fundamentals
-- Python and Java programming
-- SQL and Database Management
-- Software Development and Data Analytics
+**Technologies:** React, TypeScript, Vite, Node.js, Express, MySQL, Gemini API.
 
-### 🤝 Connect With Me
+🔗 [View Project Repository](https://github.com/purshathali-hub/AI-Powered-Smart-Toy-and-Educational-Game-Platform)
 
-- **LinkedIn:** https://www.linkedin.com/in/proddatur-purshath-ali-49aa90309/
-- **GitHub:** https://github.com/purshathali-hub
+### 2. Liver Disease Prediction
+
+A machine learning project focused on liver disease prediction.
+
+🔗 [View Project Repository](https://github.com/purshathali-hub/Liver-disease-prediction)
+
+### 3. Online Feedback Management System
+
+An academic Java project focused on collecting and managing feedback.
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+## 🎯 Areas of Interest
+
+- Software Testing and Quality Assurance
+- Manual Testing and Automation Testing
+- Software Development
+- Data Analytics and Visualization
+- Artificial Intelligence and Machine Learning
+
+---
+
+## 🌱 Currently Learning
+
+- Python and Java programming
+- SQL and Database Management
+- Software Testing Fundamentals
+- QA Methodologies and Automation Testing
+- Data Analytics using Power BI
+
+---
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/proddatur-purshath-ali-49aa90309/)
+- **GitHub:** [purshathali-hub](https://github.com/purshathali-hub)
+
+---
+
+⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories.*
